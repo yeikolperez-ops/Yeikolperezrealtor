@@ -29,6 +29,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("cita");
   eleventyConfig.addPassthroughCopy("funnel");
   eleventyConfig.addPassthroughCopy("casa");
+  eleventyConfig.addPassthroughCopy("conecta");
   eleventyConfig.addPassthroughCopy("instagram");
   eleventyConfig.addPassthroughCopy("tiktok");
   eleventyConfig.addPassthroughCopy("facebook");
